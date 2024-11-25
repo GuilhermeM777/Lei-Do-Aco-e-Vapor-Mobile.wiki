@@ -71,3 +71,4 @@ Cada botão é criado usando o método _buildMenuButton.
   - textStyle: Fonte grande e negrito.
 - Ícone:
   - Usa Icons.stars para exibir uma estrela ao lado do texto.
+***
