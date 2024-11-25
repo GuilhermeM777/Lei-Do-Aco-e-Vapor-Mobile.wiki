@@ -9,4 +9,7 @@ Aqui estará armazenado todo o projeto e suas telas.
 - [Base_Screen.Dart](https://github.com/GuilhermeM777/Lei-Do-Aco-e-Vapor-Mobile/wiki/Base_Screen.dart)
 - [Dicas_Screen.Dart](https://github.com/GuilhermeM777/Lei-Do-Aco-e-Vapor-Mobile/wiki/Dicas_Screen.Dart)
 - [Fase_Screen.Dart](https://github.com/GuilhermeM777/Lei-Do-Aco-e-Vapor-Mobile/wiki/Fases_Screen.Dart)
+- [Fases_Detalhes.Dart](https://github.com/GuilhermeM777/Lei-Do-Aco-e-Vapor-Mobile/wiki/Fases_Detalhes_Screen.Dart) 
+- [Historia_Screen.Dart](https://github.com/GuilhermeM777/Lei-Do-Aco-e-Vapor-Mobile/wiki/Historia_Screen.Dart)
+- [Musica_Screen.Dart](https://github.com/GuilhermeM777/Lei-Do-Aco-e-Vapor-Mobile/wiki/Musica_Screen.Dart) 
 
