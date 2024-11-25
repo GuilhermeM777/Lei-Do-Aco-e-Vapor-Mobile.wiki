@@ -79,3 +79,4 @@ Textos alinhados:
   - Texto grande (18) e negrito.
 - Funcionalidade:
   - Usa Navigator.pop(context) para voltar à tela anterior.
+***
