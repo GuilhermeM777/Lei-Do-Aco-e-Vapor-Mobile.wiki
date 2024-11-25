@@ -53,4 +53,4 @@ Aqui estará armazenado o desenvolvimento da tela de detalhes das fases.
 *Relacionamento com BaseScreen*
 - O FaseDetalhesScreen parece integrar com uma estrutura maior onde:
 - BaseScreen encapsula elementos comuns de todas as telas, como título e conteúdo.
-
+***
