@@ -69,4 +69,4 @@ Cria uma lista com os personagens que aparecerão na tela. Cada personagem é in
 - Estilo:
   - Botão marrom com texto dourado.
   - Bordas arredondadas e espaçamento interno.
-
+***
