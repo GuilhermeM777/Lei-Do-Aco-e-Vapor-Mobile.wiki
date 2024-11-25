@@ -1,6 +1,9 @@
 # Desenvolvimento Projeto
 Aqui estará armazenado todo o projeto e suas telas. 
 
+## Telas
+
+
 ## Main.Dart
 ![image](https://github.com/user-attachments/assets/8bf12afb-39c9-46b2-ab99-de2ad6ccee1d)
 
@@ -71,3 +74,34 @@ Cada entrada associa uma string ('/rota') a uma função que retorna o widget co
 
 ***
 
+![image](https://github.com/user-attachments/assets/7db08cd1-54d2-4656-84d1-b3b964977bed)
+
+O fundo da tela é configurado com um Container que tem uma decoração (BoxDecoration):
+  -A imagem de fundo vem do arquivo imagens/fundo.png.
+  - fit: BoxFit.cover ajusta a imagem para preencher toda a tela, mantendo as proporções.
+
+***
+
+![image](https://github.com/user-attachments/assets/376007c4-15a3-4de7-beb1-c2afe7f96b99)
+
+- Positioned posiciona o logo no canto superior esquerdo:
+  - top: -25.0: Move a imagem para cima.
+  - left: 10.0: Alinha à esquerda com margem.
+- Image.asset:
+  - Carrega a imagem do arquivo imagens/Logo.png.
+  - height: 200: Define uma altura fixa para o logo.
+  - errorBuilder: Exibe um ícone de erro caso a imagem não seja carregada.
+
+***
+
+![image](https://github.com/user-attachments/assets/527e12a5-71d8-4265-85a4-82db3e603375)
+
+- Center:
+   - Centraliza o conteúdo da Column.
+- Column:
+   - Organiza os widgets verticalmente:
+   - SizedBox(height: 180.0): Adiciona espaço acima do título.
+- Text:
+   - Mostra o título "Lei do Aço e Vapor".
+   - Usa uma fonte grande (fontSize: 32.0) e negrito.
+   - A cor é configurada como um cinza escuro semitransparente (Color(0x7b000000)).
