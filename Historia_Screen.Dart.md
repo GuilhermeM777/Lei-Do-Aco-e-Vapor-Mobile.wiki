@@ -63,3 +63,4 @@ Aqui estará armazenada o desenvolvimento da tela de história.
 - O usuário pode:
   - Voltar para a lista de histórias usando o botão "Voltar às Histórias".
   - Retornar ao menu principal clicando no botão "Voltar ao Menu".
+***
